@@ -1,0 +1,130 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+
+* { 
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Open Sans', 'Sans-serif';
+}
+
+body {
+  background-color: #f5f4f0;
+  opacity: 1;
+}
+
+.container {
+  max-width: 1120px;
+  margin: 0 auto;
+}
+
+h1 {
+  font-size: 2.25rem;
+  margin-top: .5rem;
+}
+
+h2 {
+  font-size: 2rem;
+  color: #1b1b1b;
+}
+
+h3 {
+  font-size: 1.75rem;
+  color: #1b1b1b;
+  margin: .5rem 0;
+}
+
+ul {
+  padding-left: 1rem;
+  padding-bottom: 3rem;
+}
+
+li {
+  font-weight: 700;
+  font-size: 1rem;
+}
+
+li::marker {
+  color: #1b1b1b;
+  font-size: 0.7em;
+}
+
+figcaption {
+  font-size: 1rem;
+  margin-top: 1.5rem;
+  text-align: center;
+  font-weight: 500;
+  font-style: italic;
+  color: #333;
+}
+
+div p {
+  font-size: 1rem;
+  font-weight: 400;
+  color: #333;
+  
+}
+
+.h3-margin-left {
+  margin-left: .5rem;
+}
+
+.border {
+  margin-top: 2.5rem;
+  border: 0.1px solid #d9d9d9;
+  opacity: .5;
+}
+
+
+.complement-title {
+  margin-top: 4rem;
+  font-size: 1rem;
+  font-weight: bold;
+  text-transform: uppercase;
+  color: #E1624F;
+}
+
+.img-margin-top {
+  margin-top: 2.5rem;
+}
+
+.img-margin-bottom {
+  margin-top: 4rem;
+}
+
+.description-destination-busan p {
+  margin-top: 0.5rem;
+  font-size: 1rem;
+  font-weight: 400;
+  color: #333;
+}
+
+.list-photo {
+  margin-top: 1.5rem;
+  font-weight: 700;
+}
+
+.border-margin {
+  margin: 0 0 3rem 0;
+}
+
+.content-card:nth-child(1) {
+  color: blue;
+}
+
+.content-card-list:nth-child(1) {
+  color: #591B98;
+}
+
+.content-card-list:nth-child(2) {
+  color: #E5245E;
+}
+
+.content-card-list:nth-child(3) {
+  color: #E95E10;
+}
+
+footer p {
+  text-align: center;
+  margin: 3.5rem 0;
+  color: #333;
+}
